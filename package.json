@@ -1,0 +1,22 @@
+{
+  "name": "api-salon-belleza",
+  "version": "1.0.0",
+  "description": "API REST para sistema de gestión de salón de belleza",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "nodemon servidor.js"
+  },
+  "keywords": ["salon", "api", "rest", "mysql", "sequelize"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sequelize": "^6.35.2",
+    "mysql2": "^3.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
